@@ -29,7 +29,3 @@ The main program file is **street_light.ino**.
 ##  Output
 - When it’s *dark, the LED or bulb turns **ON*.  
 - When it’s *bright, it turns **OFF*.
-
----
-
-✨ Created by [Your Name]

@@ -1,0 +1,22 @@
+int LDR = A0;        // LDR sensor connected to analog pin A0
+int lightPin = 9;    // LED or relay module connected to pin 9
+int sensorValue = 0;
+
+void setup() {
+  pinMode(LDR, INPUT);
+  pinMode(lightPin, OUTPUT);
+  Serial.begin(9600);
+}
+
+void loop() {
+  sensorValue = analogRead(LDR);
+  Serial.println(sensorValue);
+
+  if (sensorValue < 500) { // Adjust value based on light level
+    digitalWrite(lightPin, HIGH);  // Turn ON light
+  } else {
+    digitalWrite(lightPin, LOW);   // Turn OFF light
+  }
+
+  delay(500);
+}
